@@ -21,3 +21,8 @@ To become a skilled web developer by learning how to build, manage, and publish 
 ## Author
 
 JNexas
+
+## My Learning Journey
+
+I am currently learning Git and GitHub.
+I am practising version control using VS Code and Git Bash.

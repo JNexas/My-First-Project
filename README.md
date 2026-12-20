@@ -25,4 +25,4 @@ JNexas
 ## My Learning Journey
 
 I am currently learning Git and GitHub.
-I am practising version control using VS Code and Git Bash.
+I am practising version control using VS Code and Git Bash.I am improving my Git skills every day.

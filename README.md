@@ -31,3 +31,5 @@ I am practising version control using VS Code and Git Bash.
 I am improving my Git skills every day.
 
 My goal is to become a professional software developer.
+
+I am committed to mastering software development.

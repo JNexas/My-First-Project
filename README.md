@@ -33,3 +33,5 @@ I am improving my Git skills every day.
 My goal is to become a professional software developer.
 
 I am committed to mastering software development.
+
+I am learning to create commits using VS Code.

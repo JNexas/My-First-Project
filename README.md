@@ -38,4 +38,4 @@ I am learning to create commits using VS Code.
 
 I am practising Git branching using a separate development branch.
 
-I am learning how different Git branches can work independently.
+I am developing practical skills in Git branching and merging.
